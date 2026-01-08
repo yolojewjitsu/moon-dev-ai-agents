@@ -7,7 +7,7 @@
 ## 🎯 Vision
 ai agents are clearly the future and the entire workforce will be replaced or atleast using ai agents. while i am a quant and building agents for algo trading i will be contributing to all different types of ai agent flows and placing all of the agents here for free, 100% open sourced because i beleive code is the great equalizer and we have never seen a regime shift like this so i need to get this code to the people
 
-feel free to join our discord if you beleive ai agents will be integrated into the workforce
+feel free to join [our discord](https://discord.gg/8UPuVZ53bh) if you beleive ai agents will be integrated into the workforce
 
 ⭐️ [first full concise documentation video (watch here)](https://youtu.be/RlqzkSgDKDc)
 
@@ -15,7 +15,7 @@ feel free to join our discord if you beleive ai agents will be integrated into t
 📀 follow all updates here on youtube: https://www.youtube.com/playlist?list=PLXrNVMjRZUJg4M4uz52iGd1LhXXGVbIFz
 
 ## Live Agents
-- Trading Agent (`trading_agent.py`): Example agent that analyzes token data via LLM to make basic trade decisions
+- **Trading Agent** (`trading_agent.py`): **DUAL-MODE AI trading system** - Toggle between single model (fast ~10s) or swarm mode (6-model consensus ~45-60s). Swarm mode queries Claude 4.5, GPT-5, Gemini 2.5, Grok-4, DeepSeek, and DeepSeek-R1 local for majority vote trading decisions. Configure via `USE_SWARM_MODE` in config.py 
 - Strategy Agent (`strategy_agent.py`): Manages and executes trading strategies placed in the strategies folder
 - Risk Agent (`risk_agent.py`): Monitors and manages portfolio risk, enforcing position limits and PnL thresholds
 - Copy Agent (`copy_agent.py`): monitors copy bot for potential trades
@@ -39,8 +39,11 @@ feel free to join our discord if you beleive ai agents will be integrated into t
 - solana agent (`solana_agent.py`): looks at the sniper agent and the tx agent in order to select which memes may be interesting
 - million agent (`million_agent.py`): uses million context window from gemini to pull in a knowledge base
 - tiktok agent (`tiktok_agent.py`): scrolls tiktok and gets screenshots of the video + comments to extract consumer data in order to feed into algos. sometimes called social arbitrage
-- compliance agent (`compliance_agent.py`): compliance agent to make sure all arbitrage ads are compliant on facebook... tiktok coming soon...
+- compliance agent (`compliance_agent.py`): analyzes TikTok ads for Facebook advertising compliance, extracting frames and transcribing audio to check against FB guidelines
 - research agent (`research_agent`): an agent to fill the ideas.txt so the rbi agent can run forever
+- real time clips agent (`src/agents/realtime_clips_agent.py`): an ai agent that makes real time clips of streamers using obs
+- housecoin agent (`src/agents/housecoin_agent.py`): DCA (dollar cost average) agent with AI confirmation layer using Grok-4 for the thesis: 1 House = 1 Housecoin 🏠
+- swarm agent (`src/agents/swarm_agent.py`): queries 6 AI models in parallel (Claude 4.5, GPT-5, Gemini 2.5, Grok-4, DeepSeek, DeepSeek-R1 local), generates AI consensus summary, returns clean JSON with model mapping for easy parsing 🐝
 
 **⚠️ IMPORTANT: This is an experimental project. There are NO guarantees of profitability. Trading involves substantial risk of loss.**
 
@@ -66,71 +69,12 @@ feel free to join our discord if you beleive ai agents will be integrated into t
 8. Past performance does not indicate future results
 
 ## 👂 Looking for Updates?
-Project updates will be posted in discord, join here: [moondev.com](http://moondev.com) 
+Project updates will be posted in Discord, join here: [discord.gg/8UPuVZ53bh](https://discord.gg/8UPuVZ53bh) 
 
 ## 🔗 Links
 - Free Algo Trading Roadmap: [moondev.com](https://moondev.com)
 - Algo Trading Education: [algotradecamp.com](https://algotradecamp.com)
 - Business Contact [moon@algotradecamp.com](mailto:moon@algotradecamp.com)
-
-### Shipped Features 📦
-
-- [x] 3/13 - research agent (`research_agent`): an agent to fill the ideas.txt so the rbi agent can run forever
-- [x] 2/27 - compliance agent to make sure all arbitrage ads are compliant on facebook... tiktok coming soon...
-- [x] 2/25- launched tiktok agent thatscrolls tiktok and gets screenshots of the video + comments to extract consumer data in order to feed into algos. sometimes called social arbitrage
-- [x] 2/20 - launched the million agent that has a million token context so you can apply it to other agentic flows. it uses geminis flash 2.0 so that has also been added to the model factory. also built a script that takes any folder of code and outputs to a txt file. thats in the scripts folder. 
-- [x] 2/9 - created a solana agent in order to parse through the new solana launches and the copy bot list and applies filters to them before picking their top picks and opening in my browser
-- [x] 2/8 - created the sniper agent that watches for new solana token launches and will then analyze them and maybe snipe
-- [x] 2/7 - created a phone call agent that can be used for customer support, onboarding or sales with a twilio number
-- [x] 2/6 - added ollama to allow for local deepseek r1, gema and llama 3.2 and any other ollama or hugging face model
-- [x] 2/5 - clips agent to make money completed by clipping my streams into short digestible videos /clips_agent.py and you can see full training here: https://discord.gg/XAw8US9aHT
-- [x] 2/4 - code running agent is complete and put in the agents folder
-- [x] 2/3 - self executing now works, game changer
-- [x] 2/1 - working on getting a self executing ai agent to work with a debugger ai to be able to autonomosly improve my code and trading backtests
-- [x] 1/31 - added o3-mini to the model factory
-- [x] 1/31 - updated the chat agent, this is the agent i will use for all live streams to manage chat with ai
-- [x] 1/30 - created the chat agent to manage the live stream chat
-- [x] 1/30 - groq added & gemini added. new interface for handling the ever growing amount of ai's we have access to. src/models/README.md
-- [x] 1/29 - deepseek hosted locally on lambda labs, see the api script if you want to launch your own src/scripts/deepseek_api.py. how to call it src/scripts/deepseek_local_call.py
-- [x] 1/27 - built a tweet agent and video agent 
-- [x] 1/23 - build an rbi agent that codes backtests based on trading strategy videos, pdfs or words
-- [x] 1/20 - built the funding rate arbitrage trading agent to annnounce when there is a funding rate arbitrage between hyperliquid tokens and spot solana tokens. later we can update this to place the trades
-- [x] 1/17 - built chuck the chart analysis agent that reads in any crypto chart and then analyzes it to get a buy/sell/nothing reccomendation.
-- [x] 1/16 - Built Luna the Liquidation Agent with configurable time windows (15min/1hr/4hr)
-            - Updated Whale Agent to use new OI data format
-            - Fixed Funding Agent to handle new API structure
-            - All agents now using consistent Moon Dev API v2
-- [x] 1/15 - Released comprehensive API access with detailed documentation
-            - Historical liquidation data endpoints
-            - Real-time funding rate monitoring
-            - New Solana token launch tracking
-            - Detailed & combined ETH/BTC open interest historical data
-            - CopyBot data access for reference (follow list & their recent transactions)
-- [x] 1/14 - Added Funding Rate Agent that monitors and announces extreme funding rates
-            - Uses AI to analyze funding opportunities with technical context
-            - Provides voice announcements for significant funding events
-            - Tracks historical funding data for better analysis
-- [x] 1/12 - built a Listing Arbitrage Agent that identifies promising Solana tokens before they reach major exchanges
-            - Uses parallel AI analysis with technical and fundamental agents
-            - Filters by market cap and volume criteria
-            - Saves analysis results and buy recommendations to CSV
-- [x] 1/10 - built a coin gecko agent conversation between 2 ai agents and all of coin geckos data
-- [x] 1/10 - added a focus agent that will take random samples of my voice to ensure im always locked in. my kpi is 200 ai uses per day which is hard when i yap so this is the solution.
-- [x] 1/9 - Added Sentiment Analysis Agent with voice announcements and historical tracking
-            - Monitors Twitter sentiment for major tokens
-            - Tracks sentiment changes over time
-            - Announces significant sentiment shifts
-         - updated the whale agent as well to work better
-- [x] 1/8 - Added minimum balance protection to Risk Agent with configurable AI consultation
-            - Completed CopyBot portfolio analyzer with position sizing
-            - V0 of the whale agent launched
-- [x] 1/7 - CopyBot Agent: Added AI agent to analyze copybot portfolio and decide on whether it should take a position on their account 
-- [x] 1/6 - Market Data API: Added comprehensive API for liquidations, funding rates, open interest, and copybot data
-- [x] 1/5 - created a documentation training video with a full walkthrough of this github (releasing jan 7th)
-- [x] 1/4 - strategy_agent.py: an ai agent that has last say on any strategy placed in strategies folder
-- [x] 1/3 - risk_agent.py: built out an ai agent to manage risk
-- [x] 1/2 - trading_agent.py: built the first trading agent 
-- [x] 1/1 - first lines of code written
 
 ## 🚀 Quick Start Guide
 
@@ -168,6 +112,168 @@ python 3.10.9 is what was used during dev
    - Execute via `main.py`
    - Toggle agents on/off as needed
    - Monitor logs for performance
+
+---
+
+## 🌊 Swarm Trading System
+
+The **Trading Agent** (`src/agents/trading_agent.py`) is a **fully self-contained, dual-mode AI trading system**.
+
+### ⚙️ Configuration - All in One Place
+**ALL settings are at the top of `src/agents/trading_agent.py` (lines 55-95)**
+
+No need to edit multiple files - everything is configured in the trading agent itself:
+
+```python
+# 🌊 AI MODE (line 71)
+USE_SWARM_MODE = True  # True = swarm, False = single model
+
+# 📈 TRADING MODE (line 75)
+LONG_ONLY = True  # True = Long positions only (Solana on-chain, no shorting)
+                  # False = Long & Short (HyperLiquid perpetuals)
+
+# 💰 POSITION SIZING (lines 93-96)
+usd_size = 25                    # Target position size
+max_usd_order_size = 3           # Order chunk size
+MAX_POSITION_PERCENTAGE = 30     # Max % per position
+CASH_PERCENTAGE = 20             # Min cash buffer
+
+# 📊 MARKET DATA (lines 75-79)
+DAYSBACK_4_DATA = 3              # Days of history
+DATA_TIMEFRAME = '1H'            # Bar timeframe
+# Options: 1m, 3m, 5m, 15m, 30m, 1H, 2H, 4H, 6H, 8H, 12H, 1D, 3D, 1W, 1M
+
+# 🎯 TOKENS (lines 93-96)
+# ⚠️ ALL tokens in this list will be analyzed (one at a time)
+MONITORED_TOKENS = [
+    # '9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump',  # FART (disabled)
+    'DitHyRMQiSDhn5cnKMJV2CDDt6sVct96YrECiM49pump',     # housecoin (active)
+]
+```
+
+**⚠️ Important:** The swarm analyzes **ALL tokens** in `MONITORED_TOKENS` one at a time. Each token takes ~60 seconds in swarm mode. Comment out tokens you don't want to trade by adding `#` at the start of the line.
+
+### 🤖 Single Model Mode (Fast)
+- Uses one AI model for quick trading decisions
+- Response time: ~10 seconds per token
+- Best for: Fast execution, high-frequency strategies
+- Set `USE_SWARM_MODE = False` and configure `AI_MODEL_TYPE`
+
+### 🌊 Swarm Mode (Consensus)
+- Queries **6 AI models simultaneously** for consensus voting
+- Response time: ~45-60 seconds per token
+- Each model votes: **"Buy"**, **"Sell"**, or **"Do Nothing"**
+- Majority decision wins with confidence percentage
+- Best for: Higher confidence trades, 15-minute+ timeframes
+
+**Trading Actions:**
+- **"Buy"** = Bullish signal (open/maintain long position)
+- **"Sell"** = Bearish signal (close long position)
+- **"Do Nothing"** = Hold current position unchanged (no action taken)
+
+**Trading Modes:**
+
+Set `LONG_ONLY` to match your trading platform:
+
+- **True (Solana On-Chain - Default):**
+  - Long positions only (no shorting available)
+  - **"Buy"** = Opens/maintains long position
+  - **"Sell"** = Closes long position (exits to cash)
+  - **"Sell" with no position** = Does nothing (can't short)
+  - **Use case:** Spot trading on Solana, token trading
+
+- **False (HyperLiquid Perpetuals):**
+  - Long AND short positions available
+  - **"Buy"** = Opens/maintains long position
+  - **"Sell"** = Closes long OR opens short position
+  - **"Sell" with no position** = Can open short
+  - **Use case:** Perpetual futures on HyperLiquid
+
+**Portfolio Allocation:**
+- Automatically allocates capital when swarm recommends BUY signals
+- Skipped when all signals are SELL or DO NOTHING
+- Manages position sizing based on confidence levels
+
+**Active Swarm Models:**
+1. **Claude Sonnet 4.5** - Anthropic's latest reasoning model
+2. **GPT-5** - OpenAI's most advanced model
+3. **Gemini 2.5 Flash** - Google's fast multimodal model
+4. **Grok-4 Fast Reasoning** - xAI's 2M context window model
+5. **DeepSeek Chat** - DeepSeek API reasoning model
+6. **DeepSeek-R1 Local** - Local reasoning model (free!)
+
+**Example Swarm Output:**
+```
+🌊 Swarm Consensus: BUY with 83% agreement
+
+Swarm Consensus (6 models voted):
+  Buy: 5 votes
+  Sell: 0 votes
+  Do Nothing: 1 vote
+
+Individual votes:
+  - claude: Buy
+  - openai: Buy
+  - gemini: Buy
+  - xai: Buy
+  - deepseek: Buy
+  - ollama: Do Nothing
+```
+
+**Market Data Details:**
+- Current settings: 3 days @ 1H = **~72 bars per token**
+- For 15-min bars: Change `DATA_TIMEFRAME = '15m'` = **~288 bars**
+- Each query includes: Full OHLCV dataframe, strategy signals, token metadata
+
+**How to Run:**
+```bash
+# Edit settings at top of file
+vim src/agents/trading_agent.py  # Lines 55-95
+
+# Run standalone
+python src/agents/trading_agent.py
+
+# Or via main orchestrator
+python src/main.py  # Enable in ACTIVE_AGENTS
+```
+
+---
+## 🗺️ ROADMAP
+
+### In Progress
+- [x] **HyperLiquid Perps Integration** ✅
+   - Built ExchangeManager for seamless switching between Solana and HyperLiquid
+   - No router needed - using explicit imports via `nice_funcs_hyperliquid.py`
+
+### Coming Soon
+- [ ] **Polymarket Integration**
+   - Prediction market trading capabilities
+- [ ] **Base Chain Integration**
+   - Support for Base L2 network trading
+- [ ] **Extended Integration**
+   - Additional exchange support using same ExchangeManager pattern
+- [ ] **HyperLiquid Spot Trading**
+   - Spot market support on HyperLiquid
+- [ ] **Trending Agent**
+   - Spots leaders on HyperLiquid and trades with data + LLM analysis
+- [ ] **RBI Agent Updates**
+   - Continued improvements to research-based inference agent
+- [ ] **postion sizing agent**
+   - looks at volume and liquidations to determine position sizing
+- [ ] **regime agents**
+   - constantly determining the trading regime we are in and running strategies for that regime
+- [x] **execution agents** ✅
+   - when a signal is triggered ask a swarm of agents if we should abide (IMPLEMENTED: Swarm Mode in Trading Agent)
+- [ ] **polymarket sweeper agent**
+   - watches our polymarket sweeper dashboard and follows some sweepers
+
+### Future Ideas
+- [ ] **Lighter Integration**
+- [ ] **Pacifica Integration**
+- [ ] **Hibachi Integration**
+- [ ] **Aster Integration**
+- [ ] **HyperEVM Support**
+
 
 ---
 *Built with love by Moon Dev - Pioneering the future of AI-powered trading*
