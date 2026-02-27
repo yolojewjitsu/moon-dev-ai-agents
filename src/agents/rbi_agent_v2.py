@@ -52,25 +52,28 @@ except ImportError as e:
     print(f"⚠️ Could not import model_factory: {e}")
     sys.exit(1)
 
-# Model Configurations (same as v1)
+# Model Configurations
+# You can switch between "deepseek", "xai", "openai", "claude", "groq", etc.
+# Available xAI models: grok-4-fast-reasoning (best value!), grok-4-0709, grok-4-fast-non-reasoning,
+#                       grok-3, grok-3-mini, grok-code-fast-1
 RESEARCH_CONFIG = {
-    "type": "deepseek",
-    "name": "deepseek-chat"
+    "type": "xai",  # Using Grok 4 Fast Reasoning (2M context, cheap!)
+    "name": "grok-4-fast-reasoning"
 }
 
 BACKTEST_CONFIG = {
-    "type": "deepseek", 
-    "name": "deepseek-chat"
+    "type": "xai",  # Using Grok 4 Fast Reasoning for backtest coding
+    "name": "grok-4-fast-reasoning"
 }
 
 DEBUG_CONFIG = {
-    "type": "deepseek",
-    "name": "deepseek-chat"
+    "type": "xai",  # Using Grok 4 Fast Reasoning for debugging
+    "name": "grok-4-fast-reasoning"
 }
 
 PACKAGE_CONFIG = {
-    "type": "deepseek",
-    "name": "deepseek-chat"
+    "type": "xai",  # Using Grok 4 Fast Reasoning for package checking
+    "name": "grok-4-fast-reasoning"
 }
 
 # Execution Configuration
