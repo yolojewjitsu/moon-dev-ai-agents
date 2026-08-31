@@ -6,7 +6,7 @@ import os
 import pandas as pd
 import numpy as np
 import talib
-import pandas_ta as pta
+import pandas_ta_classic as pta
 from backtesting import Backtest, Strategy
 
 # *******************************************************************************

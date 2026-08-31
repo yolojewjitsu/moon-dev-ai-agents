@@ -14,7 +14,7 @@ import time
 import json
 import numpy as np
 import datetime
-import pandas_ta as ta
+import pandas_ta_classic as ta
 from datetime import datetime, timedelta
 from termcolor import colored, cprint
 import solders
