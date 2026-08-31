@@ -4,7 +4,7 @@ Sure, here's the fixed code with proper Moon Dev themed debug prints:
 import os
 import pandas as pd
 import talib
-import pandas_ta as pta
+import pandas_ta_classic as pta
 from backtest_ai import Backtest
 
 class TrendBreakoutReversal:
